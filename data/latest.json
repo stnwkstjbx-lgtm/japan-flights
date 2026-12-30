@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:05:13.173+09:00",
+  "updated": "2026-12-30T11:21:01.689+09:00",
   "sample": false,
   "source": "Google Flights (SerpApi) · 왕복 실시간",
   "filterNote": "가는편 9시 이후 · 오는편 14시 이후",
@@ -19,24 +19,60 @@
     "cheapest": {
       "originLabel": "인천",
       "origin": "ICN",
-      "price": 2434000,
+      "price": 2200000,
       "out": {
-        "airline": "에어부산",
-        "logo": "https://www.gstatic.com/flights/airline_logos/70px/BX.png",
-        "departureAt": "2027-01-21T15:05:00",
-        "arrivalAt": "2027-01-21T17:00:00",
+        "airline": "진에어",
+        "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+        "departureAt": "2027-01-21T14:50:00",
+        "arrivalAt": "2027-01-21T16:35:00",
         "stops": 0
       },
       "ret": {
-        "airline": "에어부산",
-        "logo": "https://www.gstatic.com/flights/airline_logos/70px/BX.png",
-        "departureAt": "2027-01-24T15:40:00",
-        "arrivalAt": "2027-01-24T18:05:00",
+        "airline": "진에어",
+        "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+        "departureAt": "2027-01-24T23:25:00",
+        "arrivalAt": "2027-01-25T01:40:00",
         "stops": 0
       },
       "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
     },
     "offers": [
+      {
+        "originLabel": "인천",
+        "price": 2200000,
+        "out": {
+          "airline": "진에어",
+          "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+          "departureAt": "2027-01-21T14:50:00",
+          "arrivalAt": "2027-01-21T16:35:00",
+          "stops": 0
+        },
+        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+      },
+      {
+        "originLabel": "인천",
+        "price": 2405000,
+        "out": {
+          "airline": "제주항공",
+          "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
+          "departureAt": "2027-01-21T19:10:00",
+          "arrivalAt": "2027-01-21T21:00:00",
+          "stops": 0
+        },
+        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+      },
+      {
+        "originLabel": "인천",
+        "price": 2409000,
+        "out": {
+          "airline": "에어서울",
+          "logo": "https://www.gstatic.com/flights/airline_logos/70px/RS.png",
+          "departureAt": "2027-01-21T15:20:00",
+          "arrivalAt": "2027-01-21T17:00:00",
+          "stops": 0
+        },
+        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+      },
       {
         "originLabel": "인천",
         "price": 2434000,
@@ -51,48 +87,12 @@
       },
       {
         "originLabel": "인천",
-        "price": 2473000,
-        "out": {
-          "airline": "진에어",
-          "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
-          "departureAt": "2027-01-21T09:00:00",
-          "arrivalAt": "2027-01-21T10:45:00",
-          "stops": 0
-        },
-        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-      },
-      {
-        "originLabel": "인천",
-        "price": 2484000,
+        "price": 2485000,
         "out": {
           "airline": "제주항공",
           "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
           "departureAt": "2027-01-21T16:55:00",
           "arrivalAt": "2027-01-21T18:40:00",
-          "stops": 0
-        },
-        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-      },
-      {
-        "originLabel": "인천",
-        "price": 2484000,
-        "out": {
-          "airline": "제주항공",
-          "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-          "departureAt": "2027-01-21T19:10:00",
-          "arrivalAt": "2027-01-21T21:00:00",
-          "stops": 0
-        },
-        "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-      },
-      {
-        "originLabel": "인천",
-        "price": 2535500,
-        "out": {
-          "airline": "에어서울",
-          "logo": "https://www.gstatic.com/flights/airline_logos/70px/RS.png",
-          "departureAt": "2027-01-21T15:20:00",
-          "arrivalAt": "2027-01-21T17:00:00",
           "stops": 0
         },
         "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
@@ -110,7 +110,7 @@
         "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
       }
     ],
-    "updatedAt": "2026-12-29"
+    "updatedAt": "2026-12-30"
   },
   "destinations": [
     {
@@ -121,24 +121,60 @@
       "cheapest": {
         "originLabel": "인천",
         "origin": "ICN",
-        "price": 2434000,
+        "price": 2200000,
         "out": {
-          "airline": "에어부산",
-          "logo": "https://www.gstatic.com/flights/airline_logos/70px/BX.png",
-          "departureAt": "2027-01-21T15:05:00",
-          "arrivalAt": "2027-01-21T17:00:00",
+          "airline": "진에어",
+          "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+          "departureAt": "2027-01-21T14:50:00",
+          "arrivalAt": "2027-01-21T16:35:00",
           "stops": 0
         },
         "ret": {
-          "airline": "에어부산",
-          "logo": "https://www.gstatic.com/flights/airline_logos/70px/BX.png",
-          "departureAt": "2027-01-24T15:40:00",
-          "arrivalAt": "2027-01-24T18:05:00",
+          "airline": "진에어",
+          "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+          "departureAt": "2027-01-24T23:25:00",
+          "arrivalAt": "2027-01-25T01:40:00",
           "stops": 0
         },
         "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
       },
       "offers": [
+        {
+          "originLabel": "인천",
+          "price": 2200000,
+          "out": {
+            "airline": "진에어",
+            "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
+            "departureAt": "2027-01-21T14:50:00",
+            "arrivalAt": "2027-01-21T16:35:00",
+            "stops": 0
+          },
+          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+        },
+        {
+          "originLabel": "인천",
+          "price": 2405000,
+          "out": {
+            "airline": "제주항공",
+            "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
+            "departureAt": "2027-01-21T19:10:00",
+            "arrivalAt": "2027-01-21T21:00:00",
+            "stops": 0
+          },
+          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+        },
+        {
+          "originLabel": "인천",
+          "price": 2409000,
+          "out": {
+            "airline": "에어서울",
+            "logo": "https://www.gstatic.com/flights/airline_logos/70px/RS.png",
+            "departureAt": "2027-01-21T15:20:00",
+            "arrivalAt": "2027-01-21T17:00:00",
+            "stops": 0
+          },
+          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
+        },
         {
           "originLabel": "인천",
           "price": 2434000,
@@ -153,48 +189,12 @@
         },
         {
           "originLabel": "인천",
-          "price": 2473000,
-          "out": {
-            "airline": "진에어",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/LJ.png",
-            "departureAt": "2027-01-21T09:00:00",
-            "arrivalAt": "2027-01-21T10:45:00",
-            "stops": 0
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 2484000,
+          "price": 2485000,
           "out": {
             "airline": "제주항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
             "departureAt": "2027-01-21T16:55:00",
             "arrivalAt": "2027-01-21T18:40:00",
-            "stops": 0
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 2484000,
-          "out": {
-            "airline": "제주항공",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-            "departureAt": "2027-01-21T19:10:00",
-            "arrivalAt": "2027-01-21T21:00:00",
-            "stops": 0
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 2535500,
-          "out": {
-            "airline": "에어서울",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/RS.png",
-            "departureAt": "2027-01-21T15:20:00",
-            "arrivalAt": "2027-01-21T17:00:00",
             "stops": 0
           },
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
@@ -212,7 +212,7 @@
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/osaa/270121/270124/?adults=5"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "code": "TYO",
@@ -222,19 +222,19 @@
       "cheapest": {
         "originLabel": "인천",
         "origin": "ICN",
-        "price": 2605000,
+        "price": 2681000,
         "out": {
           "airline": "제주항공",
           "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-          "departureAt": "2027-01-21T16:20:00",
-          "arrivalAt": "2027-01-21T18:40:00",
+          "departureAt": "2027-01-21T09:50:00",
+          "arrivalAt": "2027-01-21T12:15:00",
           "stops": 0
         },
         "ret": {
           "airline": "제주항공",
           "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-          "departureAt": "2027-01-24T18:15:00",
-          "arrivalAt": "2027-01-24T21:15:00",
+          "departureAt": "2027-01-24T14:00:00",
+          "arrivalAt": "2027-01-24T17:05:00",
           "stops": 0
         },
         "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
@@ -242,24 +242,48 @@
       "offers": [
         {
           "originLabel": "인천",
-          "price": 2605000,
+          "price": 2681000,
           "out": {
             "airline": "제주항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-            "departureAt": "2027-01-21T16:20:00",
-            "arrivalAt": "2027-01-21T18:40:00",
+            "departureAt": "2027-01-21T09:50:00",
+            "arrivalAt": "2027-01-21T12:15:00",
             "stops": 0
           },
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
         },
         {
           "originLabel": "인천",
-          "price": 2665370,
+          "price": 2681000,
+          "out": {
+            "airline": "제주항공",
+            "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
+            "departureAt": "2027-01-21T10:25:00",
+            "arrivalAt": "2027-01-21T12:50:00",
+            "stops": 0
+          },
+          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
+        },
+        {
+          "originLabel": "인천",
+          "price": 2753918,
           "out": {
             "airline": "이스타항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/ZE.png",
             "departureAt": "2027-01-21T16:25:00",
             "arrivalAt": "2027-01-21T19:00:00",
+            "stops": 0
+          },
+          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
+        },
+        {
+          "originLabel": "인천",
+          "price": 2756000,
+          "out": {
+            "airline": "제주항공",
+            "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
+            "departureAt": "2027-01-21T16:20:00",
+            "arrivalAt": "2027-01-21T18:40:00",
             "stops": 0
           },
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
@@ -287,33 +311,9 @@
             "stops": 0
           },
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 2855000,
-          "out": {
-            "airline": "제주항공",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/7C.png",
-            "departureAt": "2027-01-21T14:50:00",
-            "arrivalAt": "2027-01-21T17:15:00",
-            "stops": 0
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 2920500,
-          "out": {
-            "airline": "Trinity Airways",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/TW.png",
-            "departureAt": "2027-01-21T15:30:00",
-            "arrivalAt": "2027-01-21T17:55:00",
-            "stops": 0
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/tyoa/270121/270124/?adults=5"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "code": "OKA",
@@ -323,7 +323,7 @@
       "cheapest": {
         "originLabel": "인천",
         "origin": "ICN",
-        "price": 3341500,
+        "price": 2901500,
         "out": {
           "airline": "캐세이패시픽항공",
           "logo": "https://www.gstatic.com/flights/airline_logos/70px/CX.png",
@@ -335,7 +335,7 @@
           "airline": "홍콩 익스프레스항공",
           "logo": "https://www.gstatic.com/flights/airline_logos/70px/UO.png",
           "departureAt": "2027-01-24T20:15:00",
-          "arrivalAt": "2027-01-25T12:45:00",
+          "arrivalAt": "2027-01-25T13:50:00",
           "stops": 1
         },
         "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/oka/270121/270124/?adults=5"
@@ -343,7 +343,7 @@
       "offers": [
         {
           "originLabel": "인천",
-          "price": 3341500,
+          "price": 2901500,
           "out": {
             "airline": "캐세이패시픽항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/CX.png",
@@ -355,7 +355,7 @@
         },
         {
           "originLabel": "인천",
-          "price": 3389000,
+          "price": 2949000,
           "out": {
             "airline": "캐세이패시픽항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/CX.png",
@@ -379,19 +379,7 @@
         },
         {
           "originLabel": "인천",
-          "price": 4894385,
-          "out": {
-            "airline": "홍콩 익스프레스항공",
-            "logo": "https://www.gstatic.com/flights/airline_logos/70px/UO.png",
-            "departureAt": "2027-01-21T21:50:00",
-            "arrivalAt": "2027-01-22T11:00:00",
-            "stops": 1
-          },
-          "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/oka/270121/270124/?adults=5"
-        },
-        {
-          "originLabel": "인천",
-          "price": 5581720,
+          "price": 5746000,
           "out": {
             "airline": "홍콩항공",
             "logo": "https://www.gstatic.com/flights/airline_logos/70px/HX.png",
@@ -402,7 +390,7 @@
           "bookingUrl": "https://www.skyscanner.co.kr/transport/flights/icn/oka/270121/270124/?adults=5"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     }
   ]
 }
